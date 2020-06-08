@@ -41,10 +41,11 @@ The MyBlogs application will implement at minimum the following functionality (i
 
 # Allows logging users in and out.
 
-#Allows logged users to edit their data.
+# Allows logged users to edit their data.
 
 # Allows logged users to create, edit and delete their blog posts.
 
 # Allows administrators full management of all users and blog posts.
+
 
 More functionality can be additionally included.
