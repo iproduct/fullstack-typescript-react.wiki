@@ -4,22 +4,28 @@ __TOC__
 
 '''IMPORTANT: All solutions should be original. Similar solutions will be discarded.'''
 
-Problem 1: Simple Blogging
+=== Задача 1: Simple Blogging - Web Page Layouts ===
+''Design and implement static layout templates for main web pages in MyBlogs web site.''
 
+''MyBlogs'' web site will be implemented as a ''Single Page Application (SPA)'' using ''ReactJS'' for front end, and ''ExpressJS'' as back end. The first assignment will be to design and implement using HTML 5 and CSS a static web page templates for the main pages of the MyBlogs application. You can choose which layout approach to employ: 
+* Using floats
+* Using Flexbox
+* Using Grid Layout 
+The MyBlogs application will implement at minimum the following functionality (it will be implmented in the next assignments):
 
+# Create a new blog post:
+#* дата на публикуване; 
+#* заглавие; 
+#* автор; 
+#* текст - с поддръжка на Markdown;
+#* ключови думи - tags;
+#* URL на изображение (незадължително);
+#* статус - активен (по подразбиране) или неактивен.
 
-Да се реализира клиентско (браузър) приложение без презареждане на страницата Single Page Application (SPA) с избрана от вас JavaScript библиотека (препоръчително Angular или ReactJS). Приложението трябва да реализира следната функционалност:
+# Извеждане на последните 15 блог поста, с възможност за филтриране по статус на поста, в съкратен (summary) формат (до 150 символа), сортирани (обратно - descending) по дата на публикуване ''(10 точки)''.
 
-    Въвеждане на нов блог пост (10 точки):
-        дата на публикуване;
-        заглавие;
-        автор;
-        текст - с поддръжка на Markdown;
-        ключови думи - tags;
-        URL на изображение (незадължително);
-        статус - активен (по подразбиране) или неактивен.
-    Извеждане на последните 15 блог поста, с възможност за филтриране по статус на поста, в съкратен (summary) формат (до 150 символа), сортирани (обратно - descending) по дата на публикуване (10 точки).
-    Извежда списък на всички публикации, като до всяка публикация се извеждат бутон за редактиране и бутон за изтриване на публикацията, който да активира съответната функционалност (редактиране в нов изглед - view или изтриване) (10 точки).
-    Рутиране между отделните изгледи (views) описани в предишните точки (10 точки).
+# Извежда списък на всички публикации, като до всяка публикация се извеждат бутон за редактиране и бутон за изтриване на публикацията, който да активира съответната функционалност (редактиране в нов изглед - view или изтриване)  ''(10 точки)''.
 
-Максимален брой точки: 40.
+# Рутиране между отделните изгледи (views) описани в предишните точки ''(10 точки)''.
+
+''Максимален брой точки: 40.''
