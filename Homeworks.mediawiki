@@ -13,19 +13,38 @@ __TOC__
 * Using Grid Layout 
 The MyBlogs application will implement at minimum the following functionality (it will be implmented in the next assignments):
 
-# Create a new blog post:
-#* дата на публикуване; 
-#* заглавие; 
-#* автор; 
-#* текст - с поддръжка на Markdown;
-#* ключови думи - tags;
-#* URL на изображение (незадължително);
-#* статус - активен (по подразбиране) или неактивен.
+# Create a new blog ''Post'':
+#* post identifier; 
+#* date of publication; 
+#* title; 
+#* author; 
+#* text - with Markdown support;
+#* key words - tags;
+#* blog picture URL;
+#* status - active (by deafult) or inactive.
 
-# Извеждане на последните 15 блог поста, с възможност за филтриране по статус на поста, в съкратен (summary) формат (до 150 символа), сортирани (обратно - descending) по дата на публикуване ''(10 точки)''.
+# Create a new ''User'':
+#* user identifier;
+#* first name of the user; 
+#* last name of the user; 
+#* login username - up to 15 word characters;
+#* password (at least 8 characters, at least one digit and one character different from letter or digit);
+#* gender;
+#* user role (''author'' or ''admin'');
+#* user picture URL (optional, if missing a default avatar should be presented depending on user gender);
+#* brief information about the author (up to 512 characters);
+#* validity status - (''active'', ''suspended'' or ''deactivated'');
+#* data and time of registration (generated automatically); 
+#* data and time of last modification (generated automatically); 
 
-# Извежда списък на всички публикации, като до всяка публикация се извеждат бутон за редактиране и бутон за изтриване на публикацията, който да активира съответната функционалност (редактиране в нов изглед - view или изтриване)  ''(10 точки)''.
+# Present the latest 15 blog posts, with ability to search, to sort, and to filter by the post status, in a summary format (up to 150 characters).
 
-# Рутиране между отделните изгледи (views) описани в предишните точки ''(10 точки)''.
+# Allows logging users in and out.
 
-''Максимален брой точки: 40.''
+#Allows logged users to edit their data.
+
+# Allows logged users to create, edit and delete their blog posts.
+
+# Allows administrators full management of all users and blog posts.
+
+More functionality can be additionally included.
