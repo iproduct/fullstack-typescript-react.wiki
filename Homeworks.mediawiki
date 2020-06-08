@@ -47,5 +47,5 @@ The MyBlogs application will implement at minimum the following functionality (i
 
 # Allows administrators full management of all users and blog posts.
 
-
-More functionality can be additionally included.
+<br>
+Additional functionality can be included.
