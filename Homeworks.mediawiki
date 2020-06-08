@@ -4,7 +4,7 @@ __TOC__
 
 '''IMPORTANT: All solutions should be original. Similar solutions will be discarded.'''
 
-=== Задача 1: Simple Blogging - Web Page Layouts ===
+=== Problem 1: MyBlogs - Web Page Layouts ===
 ''Design and implement static layout templates for main web pages in MyBlogs web site.''
 
 ''MyBlogs'' web site will be implemented as a ''Single Page Application (SPA)'' using ''ReactJS'' for front end, and ''ExpressJS'' as back end. The first assignment will be to design and implement using HTML 5 and CSS a static web page templates for the main pages of the MyBlogs application. You can choose which layout approach to employ: 
