@@ -69,8 +69,8 @@ Sample project ideas:
 [https://github.com/iproduct/course-java-web-development/wiki/Project-5:-Agile-Sprints]
 
 
-=== Problem 3: MyBlogs - Web Page Layouts ===
-''Using the MyBlog site template implemented in Homework 1''
+=== Problem 3: MyBlogs - OOP in ECMAScript 6+ ===
+Using the MyBlog site template implemented in Homework 1
 
 [https://github.com/iproduct/fullstack-typescript-react/wiki/Homeworks#Problem_1_MyBlogs__Web_Page_Layouts]
 
