@@ -49,3 +49,28 @@ The MyBlogs application will implement at minimum the following functionality (i
 
 <br>
 Additional functionality can be included.
+
+
+=== Problem 2: Propose Your Own Project ===
+''Propose a course project and describe your proposal using provided sample template:''
+
+[https://docs.google.com/document/d/1OLeRw-ekEQRPHTLmcrt6Ikp_dmJ8aHbP4Tu0-wfAXjo/edit?usp=sharing]
+
+Please complete all sections of the template and submit it here. Change the provided sample data.
+
+Table in Google Docs with project repositories under pseudonym:
+
+[https://docs.google.com/spreadsheets/d/1SDe6nJ--7rc-wkRdrnZhx6SoPzAjotom_AdpzVjW46k/edit?usp=sharing]
+
+Please add the current project proposal document in the docs folder of your project repository.
+
+Sample project ideas: 
+
+[https://github.com/iproduct/course-java-web-development/wiki/Project-5:-Agile-Sprints]
+
+
+=== Problem 3: MyBlogs - Web Page Layouts ===
+''Using the MyBlog site template implemented in Homework 1''
+
+[https://github.com/iproduct/fullstack-typescript-react/wiki/Homeworks#Problem_1_MyBlogs__Web_Page_Layouts]
+implement at the web client site (in memory) Create-Read-Update-Delete (CRUD) functionality for Blog Posts and demonstrate the results.
