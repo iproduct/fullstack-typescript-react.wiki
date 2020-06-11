@@ -73,4 +73,5 @@ Sample project ideas:
 ''Using the MyBlog site template implemented in Homework 1''
 
 [https://github.com/iproduct/fullstack-typescript-react/wiki/Homeworks#Problem_1_MyBlogs__Web_Page_Layouts]
+
 implement at the web client site (in memory) Create-Read-Update-Delete (CRUD) functionality for Blog Posts and demonstrate the results.
